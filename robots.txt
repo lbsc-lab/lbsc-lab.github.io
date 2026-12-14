@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lbsc-lab.github.io/sitemap.xml
