@@ -1,8 +1,0 @@
-cff-version: 1.2.0
-message: "If you use LBSC website content, cite the website. Cite specific software, datasets, and publications by their DOI when available."
-title: "Laboratory of Biological Systems and Complexity"
-url: "https://lbsc-lab.github.io/"
-type: website
-license: CC-BY-4.0
-authors:
-  - name: "Laboratory of Biological Systems and Complexity"
